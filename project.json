@@ -1,9 +1,7 @@
 {
   "title": "prelit_01A_presil",
   "date": "4/02/26",
-  "description": {
-    "es": ""
-  },
+  "description": {},
   "license": {
     "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
   },
@@ -15,7 +13,7 @@
   "thumbnail": "project-thumb.jpg",
   "activities": 15,
   "mediaFiles": 18,
-  "totalSize": 518403,
+  "totalSize": 519256,
   "files": [
     "1.png",
     "favicon.ico",
